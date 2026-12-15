@@ -1,0 +1,4 @@
+interface:
+  display_name: "试卷识别与打印排版"
+  short_description: "结合原图、语境和选项补全模糊题文，生成可搜索的黑白试卷 PDF"
+  default_prompt: "用 $exam-ocr-print 把这份扫描试卷做成可搜索、可黑白打印的文字版 PDF，结合上下文和选项补全模糊印刷文字，保留作答空格。"
